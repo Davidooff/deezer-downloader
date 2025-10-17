@@ -1,0 +1,29 @@
+[package]
+name = "deezer"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "deezer"
+path = "src/lib.rs"
+
+[dependencies]
+reqwest = { version = "0.12.*", features = ["json", "stream", "cookies"] }
+tokio = { version = "1.47.1", features = ["full"] }
+dotenv = "0.15"
+dotenv_codegen = "0.15"
+redis = { version =  "0.32.0", features = ["aio", "tokio-comp"]  }
+regex = "1.12.2"
+serde_json = "1.0.145"
+axum = { version = "0.8.6" }
+serde = { version = "1.0.228", features = ["derive"] }
+blowfish = { version = "0.9.1", features = ["bcrypt"] }
+thiserror = "2.0.17"
+url = "2.5.7"
+bytes = "1.10.1"
+futures = "0.3.31"
+md5 = "0.8.0"
+cbc = "0.1.2"
+tokio-stream = "0.1.17"
+tokio-util = "0.7.15"
+axum-core = "0.5.2"
